@@ -1,0 +1,33 @@
+﻿# Git
+.git/
+.github/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Local datasets and MLflow tracking
+data/
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# Secrets
+.env
+.env.*
+
+# Not needed in the production image
+notebooks/
+tests/
+scripts/
+
+# Logs
+*.log

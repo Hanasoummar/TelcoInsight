@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+mlflow
+fastapi
+uvicorn
+pydantic
+python-dotenv
+joblib
+great-expectations
+pytest
+seaborn 
+statsmodels
+xgboost
+pytest
+pydantic-settings
